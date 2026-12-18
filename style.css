@@ -32,6 +32,7 @@ h3 a:hover{color:var(--blue)}
 .authors span,.authors strong{display:inline-block}
 .meta{display:flex;flex-wrap:wrap;gap:0 9px;align-items:baseline;font-size:16px}
 em{color:#242a30}
+.highlight{color:#b42318;font-style:normal}
 summary{cursor:pointer;list-style:none;display:inline-block}
 summary::-webkit-details-marker{display:none}
 details[open]{flex-basis:100%}
