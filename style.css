@@ -69,13 +69,9 @@ h3{font-size:17px}.authors,.meta{font-size:15px}.authors{margin:6px 0}
 :is(.pub-year,.more-pubs) em{display:block;margin-top:2px}
 :is(.pub-year,.more-pubs) em:before{content:none}
 }
-article:has(+ .more-pubs),.pub-year:has(+ .more-pubs){border:0;padding-bottom:6px}
-.more-pubs{padding:0 0 12px calc(23% + 30px);border-bottom:1px solid var(--rule);line-height:1.45}
-.pub-year+.more-pubs{padding-left:90px}
-.more-pubs summary{display:flex;align-items:center;gap:8px;width:fit-content;font-size:14px;color:#586574;padding:5px 0}
+.more-pubs{border-bottom:1px solid var(--rule);line-height:1.45}
+.more-pubs summary{display:flex;align-items:center;gap:9px;width:fit-content;font-size:14px;color:#586574;padding:14px 0}
 .more-pubs summary:before{content:"";width:6px;height:6px;margin:0 3px 0 1px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(-45deg)}
 .more-pubs[open] summary:before{transform:rotate(45deg) translateY(-2px)}
-.more-pubs div{padding:6px 0 4px}
-@media(max-width:860px){article+.more-pubs{padding-left:calc(25% + 22px)}}
-@media(max-width:700px){article+.more-pubs,.pub-year+.more-pubs{padding-left:0}.more-pubs summary{min-height:36px}}
+.more-pubs ul{padding:2px 0 18px}
 @media print{main{width:100%}article{break-inside:avoid}details,footer{display:none}}
