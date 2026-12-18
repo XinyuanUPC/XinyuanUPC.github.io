@@ -54,19 +54,28 @@ article{grid-template-columns:1fr;gap:14px;padding:20px 0}
 h3{font-size:17px}.authors,.meta{font-size:15px}.authors{margin:6px 0}
 }
 .pub-year{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:19px 0;border-bottom:1px solid var(--rule)}
-.pub-year ul{margin:0;padding:0;list-style:none}
-.pub-year li{break-inside:avoid;line-height:1.45}
-.pub-year li+li{margin-top:14px}
-.pub-year a{font-size:16.5px;font-weight:600}
-.pub-year p{margin-top:3px;font-size:15px;color:#45505c}
-.pub-year strong{color:#20252b;white-space:nowrap}
-.pub-year em{color:#45505c}
-.pub-year em:before{content:" · ";font-style:normal}
+:is(.pub-year,.more-pubs) ul{margin:0;padding:0;list-style:none}
+:is(.pub-year,.more-pubs) li{break-inside:avoid;line-height:1.45}
+:is(.pub-year,.more-pubs) li+li{margin-top:14px}
+:is(.pub-year,.more-pubs) a{font-size:16.5px;font-weight:600}
+:is(.pub-year,.more-pubs) p{margin-top:3px;font-size:15px;color:#45505c}
+:is(.pub-year,.more-pubs) strong{color:#20252b;white-space:nowrap}
+:is(.pub-year,.more-pubs) em{color:#45505c}
+:is(.pub-year,.more-pubs) em:before{content:" · ";font-style:normal}
 @media(max-width:700px){
 .pub-year{grid-template-columns:1fr;gap:10px;padding:16px 0}
-.pub-year a{font-size:16px}
-.pub-year p{font-size:14px}
-.pub-year em{display:block;margin-top:2px}
-.pub-year em:before{content:none}
+:is(.pub-year,.more-pubs) a{font-size:16px}
+:is(.pub-year,.more-pubs) p{font-size:14px}
+:is(.pub-year,.more-pubs) em{display:block;margin-top:2px}
+:is(.pub-year,.more-pubs) em:before{content:none}
 }
+article:has(+ .more-pubs),.pub-year:has(+ .more-pubs){border:0;padding-bottom:6px}
+.more-pubs{padding:0 0 12px calc(23% + 30px);border-bottom:1px solid var(--rule);line-height:1.45}
+.pub-year+.more-pubs{padding-left:90px}
+.more-pubs summary{display:flex;align-items:center;gap:8px;width:fit-content;font-size:14px;color:#586574;padding:5px 0}
+.more-pubs summary:before{content:"";width:6px;height:6px;margin:0 3px 0 1px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(-45deg)}
+.more-pubs[open] summary:before{transform:rotate(45deg) translateY(-2px)}
+.more-pubs div{padding:6px 0 4px}
+@media(max-width:860px){article+.more-pubs{padding-left:calc(25% + 22px)}}
+@media(max-width:700px){article+.more-pubs,.pub-year+.more-pubs{padding-left:0}.more-pubs summary{min-height:36px}}
 @media print{main{width:100%}article{break-inside:avoid}details,footer{display:none}}
