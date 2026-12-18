@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xinyuan Chen (陈心远) | China University of Petroleum (East China)</title>
+<meta name="description" content="Xinyuan Chen (陈心远) is a Ph.D. student at China University of Petroleum (East China) working on 3D and 4D content generation, digital humans, and simulation for embodied AI.">
+<link rel="canonical" href="https://xinyuanupc.github.io/">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Xinyuan Chen · 陈心远">
+<meta property="og:description" content="3D and 4D content generation, digital humans, and simulation for embodied AI.">
+<meta property="og:image" content="https://xinyuanupc.github.io/assets/xinyuan.jpg">
+<meta property="og:url" content="https://xinyuanupc.github.io/">
+</head>
+<body id="top">
+<main>
+<header>
+  <div class="profile">
+    <div>
+      <h1>Xinyuan Chen <span lang="zh-CN">陈心远</span></h1>
+      <p class="bio">I am a Ph.D. student in Computer Science and Technology at <a href="https://english.upc.edu.cn/">China University of Petroleum (East China)</a> in Qingdao, China. I received my M.S. degree from <a href="https://www.sdnu.edu.cn/">Shandong Normal University</a> in 2024.</p>
+      <nav class="links" aria-label="Contact and profiles">
+        <a href="mailto:b24070011@s.upc.edu.cn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>b24070011 [at] s.upc.edu.cn</a>
+        <a href="https://scholar.google.com/citations?user=VWR1qN4AAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m1 9 11-5 11 5-11 5zM5 11v6q7 5 14 0v-6M22 10v6"/></svg>Google Scholar</a>
+        <a href="https://github.com/XinyuanUPC"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21v-3c-4 1-4-2-6-2m14 5v-4q0-1-1-2c3-.4 6-2 6-6q0-2-1.8-3.5.6-1.2 0-3.5c-2.2 0-3.6 1-4.2 1.5a14 14 0 0 0-6 0C8.4 3 7 2 4.8 2q-.6 2.3 0 3.5Q3 7 3 9c0 4 3 5.6 6 6q-1 1-1 2"/></svg>GitHub</a>
+      </nav>
+    </div>
+    <img class="portrait" src="assets/xinyuan.jpg" width="256" height="256" alt="Portrait of Xinyuan Chen">
+  </div>
+  <p class="research">My research interests include <strong>3D and 4D content generation</strong>, <strong>digital humans</strong>, and <strong>simulation for embodied AI</strong>. I study how to reconstruct people interacting with objects from a single image and how to generate indoor scenes where people can move around and use the furniture.</p>
+</header>
+<section aria-labelledby="News">
+  <div class="heading"><h2 id="News">News</h2></div>
+  <ul class="news">
+    <li><time datetime="2026-12">[2026/12]</time><span>I released the code for <a href="https://github.com/XinyuanUPC/IOHP-NeurIPS-2026">IOHP</a> and <a href="https://github.com/XinyuanUPC/IPScene">IPScene</a>, two projects on interactive 3D indoor scene generation.</span></li>
+    <li><time datetime="2026-12">[2026/12]</time><span>Our paper on <a href="#iohp">spatially feasible indoor scene generation</a> appeared at NeurIPS 2026.</span></li>
+    <li><time datetime="2026-09">[2026/09]</time><span>Our papers <a href="#partchoi">PartCHOI</a> and <a href="#collisions">Inclusive Interactive Collisions</a> appeared at ECCV 2026.</span></li>
+    <li><time datetime="2026-06">[2026/06]</time><span>Our work on protecting images against unauthorized edits, <a href="#unidef">UniDef</a>, appeared at CVPR 2026.</span></li>
+  </ul>
+</section>
+<section aria-labelledby="Publications">
+  <div class="heading"><h2 id="Publications">Selected Publications</h2><a href="https://scholar.google.com/citations?user=VWR1qN4AAAAJ&amp;hl=en">Full list on Google Scholar ↗</a></div>
+  <p style="margin-top:9px;font-size:14px;color:#505962">† Corresponding author</p>
+  <article id="iohp">
+    <a class="teaser" href="https://neurips.cc/virtual/2026/poster/151858" tabindex="-1"><img src="assets/iohp.jpg" alt="Generated room layouts with human interaction constraints" width="750" height="279" loading="lazy"></a>
+    <div>
+      <h3><a href="https://neurips.cc/virtual/2026/poster/151858">Spatially Feasible 3D Indoor Scene Generation via Interaction-Oriented Human Proxy</a></h3>
+      <p class="authors"><strong>Xinyuan Chen</strong>, <span>Mingwen Shao</span>, <span>Qiao Zhang</span>, <span>Qinglin Zhan</span>, <span>Xiang Lv</span>, <span>Boyuan Yang</span>, <span>Jixuan Shi</span>, <span>Lingzhuang Meng</span>, <span>Chang Liu</span>, <span>Shanshan Song</span>, <span>Ling Jian</span></p>
+      <div class="meta"><em>NeurIPS 2026</em> <a href="https://neurips.cc/virtual/2026/poster/151858">[Paper]</a> <a href="https://github.com/XinyuanUPC/IOHP-NeurIPS-2026">[Code]</a> <a href="https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151858.png?t=1793957543.7786431">[Poster]</a>
+        <details><summary>[BibTeX]</summary><pre>@inproceedings{chen2026iohp,
+  title = {{Spatially Feasible 3D Indoor Scene Generation via Interaction-Oriented Human Proxy}},
+  author = {Xinyuan Chen and Mingwen Shao and Qiao Zhang and Qinglin Zhan and Xiang Lv and Boyuan Yang and Jixuan Shi and Lingzhuang Meng and Chang Liu and Shanshan Song and Ling Jian},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year = {2026},
+  url = {https://neurips.cc/virtual/2026/poster/151858}
+}</pre></details>
+      </div>
+    </div>
+  </article>
+  <article id="partchoi">
+    <a class="teaser" href="https://doi.org/10.1007/978-3-032-37350-2_5" tabindex="-1"><img src="assets/partchoi.jpg" alt="People interacting with objects across multiple views" width="750" height="447" loading="lazy"></a>
+    <div>
+      <h3><a href="https://doi.org/10.1007/978-3-032-37350-2_5">PartCHOI: Part-Aware Guidance for Clothed Human-Object Interaction Generation</a></h3>
+      <p class="authors"><span>Mingwen Shao</span>, <strong>Xinyuan Chen<sup>†</sup></strong>, <span>Qiao Zhang</span>, <span>Xiang Lv</span>, <span>Lingzhuang Meng</span>, <span>Qinglin Zhan</span>, <span>Chang Liu</span>, <span>Chao Dong</span></p>
+      <div class="meta"><em>ECCV 2026</em> <a href="https://doi.org/10.1007/978-3-032-37350-2_5">[Paper]</a> <a href="https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7463.pdf">[PDF]</a> <a href="https://eccv.ecva.net/virtual/2026/poster/4787">[Poster]</a>
+        <details><summary>[BibTeX]</summary><pre>@inproceedings{shao2026partchoi,
+  title = {{PartCHOI: Part-Aware Guidance for Clothed Human-Object Interaction Generation}},
+  author = {Mingwen Shao and Xinyuan Chen and Qiao Zhang and Xiang Lv and Lingzhuang Meng and Qinglin Zhan and Chang Liu and Chao Dong},
+  booktitle = {Computer Vision – ECCV 2026},
+  year = {2026},
+  pages = {75--93},
+  doi = {10.1007/978-3-032-37350-2_5},
+  url = {https://doi.org/10.1007/978-3-032-37350-2_5}
+}</pre></details>
+      </div>
+    </div>
+  </article>
+  <article id="repochoi">
+    <a class="teaser" href="https://doi.org/10.1016/j.patcog.2026.114813" tabindex="-1"><img src="assets/repochoi.jpg" alt="Single-view human and object reconstructions" width="750" height="225" loading="lazy"></a>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.patcog.2026.114813">RePoCHOI: Single-view 3D reconstruction of clothed human-object interaction via relational pose optimization</a></h3>
+      <p class="authors"><strong>Xinyuan Chen</strong>, <span>Mingwen Shao</span>, <span>Qiao Zhang</span>, <span>Xiang Lv</span>, <span>Qinglin Zhan</span>, <span>Chang Liu</span>, <span>Lingzhuang Meng</span></p>
+      <div class="meta"><em>Pattern Recognition, 182 (2027)</em> <a href="https://doi.org/10.1016/j.patcog.2026.114813">[Paper]</a>
+        <details><summary>[BibTeX]</summary><pre>@article{chen2027repochoi,
+  title = {{RePoCHOI: Single-view 3D reconstruction of clothed human-object interaction via relational pose optimization}},
+  author = {Xinyuan Chen and Mingwen Shao and Qiao Zhang and Xiang Lv and Qinglin Zhan and Chang Liu and Lingzhuang Meng},
+  journal = {Pattern Recognition},
+  year = {2027},
+  volume = {182},
+  pages = {114813},
+  doi = {10.1016/j.patcog.2026.114813},
+  url = {https://doi.org/10.1016/j.patcog.2026.114813}
+}</pre></details>
+      </div>
+    </div>
+  </article>
+  <article id="ofhuman">
+    <a class="teaser" href="https://doi.org/10.1016/j.engappai.2026.115335" tabindex="-1"><img src="assets/ofhuman.jpg" alt="Front and back views reconstructed from individual photographs" width="750" height="201" loading="lazy"></a>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.engappai.2026.115335">Optimization-based fast single-image three-dimensional clothed human reconstruction via Gaussian Splatting</a></h3>
+      <p class="authors"><strong>Xinyuan Chen</strong>, <span>Mingwen Shao</span>, <span>Qiao Zhang</span>, <span>Xiang Lv</span>, <span>Yan Wang</span></p>
+      <div class="meta"><em>Engineering Applications of Artificial Intelligence, 181 (2026)</em> <a href="https://doi.org/10.1016/j.engappai.2026.115335">[Paper]</a>
+        <details><summary>[BibTeX]</summary><pre>@article{chen2026ofhuman,
+  title = {{Optimization-based fast single-image three-dimensional clothed human reconstruction via Gaussian Splatting}},
+  author = {Xinyuan Chen and Mingwen Shao and Qiao Zhang and Xiang Lv and Yan Wang},
+  journal = {Engineering Applications of Artificial Intelligence},
+  year = {2026},
+  volume = {181},
+  pages = {115335},
+  doi = {10.1016/j.engappai.2026.115335},
+  url = {https://doi.org/10.1016/j.engappai.2026.115335}
+}</pre></details>
+      </div>
+    </div>
+  </article>
+  <article id="collisions">
+    <a class="teaser" href="https://doi.org/10.1007/978-3-032-37132-4_15" tabindex="-1"><img src="assets/collisions.jpg" alt="Compositional 3D reconstructions from reference images" width="750" height="516" loading="lazy"></a>
+    <div>
+      <h3><a href="https://doi.org/10.1007/978-3-032-37132-4_15">Inclusive Interactive Collisions for Multi-View Consistent Compositional 3D Generation</a></h3>
+      <p class="authors"><span>Chang Liu</span>, <span>Mingwen Shao</span>, <span>Xiang Lv</span>, <strong>Xinyuan Chen</strong>, <span>Lingzhuang Meng</span>, <span>Qiao Zhang</span>, <span>Zhengyi Gong</span>, <span>Jinghao Hu</span></p>
+      <div class="meta"><em>ECCV 2026</em> <a href="https://doi.org/10.1007/978-3-032-37132-4_15">[Paper]</a> <a href="https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3715.pdf">[PDF]</a> <a href="https://eccv.ecva.net/virtual/2026/poster/3923">[Poster]</a>
+        <details><summary>[BibTeX]</summary><pre>@inproceedings{liu2026collisions,
+  title = {{Inclusive Interactive Collisions for Multi-View Consistent Compositional 3D Generation}},
+  author = {Chang Liu and Mingwen Shao and Xiang Lv and Xinyuan Chen and Lingzhuang Meng and Qiao Zhang and Zhengyi Gong and Jinghao Hu},
+  booktitle = {Computer Vision – ECCV 2026},
+  year = {2026},
+  pages = {260--276},
+  doi = {10.1007/978-3-032-37132-4_15},
+  url = {https://doi.org/10.1007/978-3-032-37132-4_15}
+}</pre></details>
+      </div>
+    </div>
+  </article>
+  <article id="unidef">
+    <a class="teaser" href="https://openaccess.thecvf.com/content/CVPR2026/html/Shao_UniDef_Universal_Defense_Against_Unauthorized_Image_Manipulation_CVPR_2026_paper.html" tabindex="-1"><img src="assets/unidef.png" alt="Image editing results with and without protection" width="839" height="236" loading="lazy"></a>
+    <div>
+      <h3><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Shao_UniDef_Universal_Defense_Against_Unauthorized_Image_Manipulation_CVPR_2026_paper.html">UniDef: Universal Defense Against Unauthorized Image Manipulation</a></h3>
+      <p class="authors"><span>Mingwen Shao</span>, <span>Lingzhuang Meng</span>, <span>Xiang Lv</span>, <span>Mengyao Wu</span>, <strong>Xinyuan Chen</strong>, <span>Qiao Zhang</span>, <span>Chang Liu</span>, <span>Yuanjian Qiao</span>, <span>Chao Dong</span></p>
+      <div class="meta"><em>CVPR 2026</em> <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Shao_UniDef_Universal_Defense_Against_Unauthorized_Image_Manipulation_CVPR_2026_paper.html">[Paper]</a> <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Shao_UniDef_Universal_Defense_Against_Unauthorized_Image_Manipulation_CVPR_2026_paper.pdf">[PDF]</a>
+        <details><summary>[BibTeX]</summary><pre>@inproceedings{shao2026unidef,
+  title = {{UniDef: Universal Defense Against Unauthorized Image Manipulation}},
+  author = {Mingwen Shao and Lingzhuang Meng and Xiang Lv and Mengyao Wu and Xinyuan Chen and Qiao Zhang and Chang Liu and Yuanjian Qiao and Chao Dong},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  year = {2026},
+  pages = {8631--8640},
+  url = {https://openaccess.thecvf.com/content/CVPR2026/html/Shao_UniDef_Universal_Defense_Against_Unauthorized_Image_Manipulation_CVPR_2026_paper.html}
+}</pre></details>
+      </div>
+    </div>
+  </article>
+  <article id="alignment">
+    <a class="teaser" href="https://doi.org/10.1016/j.inffus.2026.104596" tabindex="-1"><img src="assets/alignment.jpg" alt="Multi-object video editing and attention maps" width="750" height="309" loading="lazy"></a>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.inffus.2026.104596">Semantic-aware content alignment for multi-object video editing</a></h3>
+      <p class="authors"><span>Xiang Lv</span>, <span>Mingwen Shao</span>, <span>Lingzhuang Meng</span>, <span>Chang Liu</span>, <span>Yisi Luo</span>, <span>Qiao Zhang</span>, <strong>Xinyuan Chen</strong>, <span>Qinglin Zhan</span></p>
+      <div class="meta"><em>Information Fusion, 137 (2027)</em> <a href="https://doi.org/10.1016/j.inffus.2026.104596">[Paper]</a>
+        <details><summary>[BibTeX]</summary><pre>@article{lv2027alignment,
+  title = {{Semantic-aware content alignment for multi-object video editing}},
+  author = {Xiang Lv and Mingwen Shao and Lingzhuang Meng and Chang Liu and Yisi Luo and Qiao Zhang and Xinyuan Chen and Qinglin Zhan},
+  journal = {Information Fusion},
+  year = {2027},
+  volume = {137},
+  pages = {104596},
+  doi = {10.1016/j.inffus.2026.104596},
+  url = {https://doi.org/10.1016/j.inffus.2026.104596}
+}</pre></details>
+      </div>
+    </div>
+  </article>
+  <article id="dfp">
+    <a class="teaser" href="https://doi.org/10.1016/j.inffus.2026.104728" tabindex="-1"><img src="assets/dfp.jpg" alt="Defect localization on industrial images" width="750" height="576" loading="lazy"></a>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.inffus.2026.104728">DFP-AD: A Dynamic Frequency Prototype Framework for Unsupervised Anomaly Detection</a></h3>
+      <p class="authors"><span>Qiao Zhang</span>, <span>Mingwen Shao</span>, <strong>Xinyuan Chen</strong>, <span>Xiang Lv</span>, <span>Lingzhuang Meng</span>, <span>Chang Liu</span></p>
+      <div class="meta"><em>Information Fusion, 138 (2027)</em> <a href="https://doi.org/10.1016/j.inffus.2026.104728">[Paper]</a>
+        <details><summary>[BibTeX]</summary><pre>@article{zhang2027dfp,
+  title = {{DFP-AD: A Dynamic Frequency Prototype Framework for Unsupervised Anomaly Detection}},
+  author = {Qiao Zhang and Mingwen Shao and Xinyuan Chen and Xiang Lv and Lingzhuang Meng and Chang Liu},
+  journal = {Information Fusion},
+  year = {2027},
+  volume = {138},
+  pages = {104728},
+  doi = {10.1016/j.inffus.2026.104728},
+  url = {https://doi.org/10.1016/j.inffus.2026.104728}
+}</pre></details>
+      </div>
+    </div>
+  </article>
+  <article id="suv">
+    <a class="teaser" href="https://openaccess.thecvf.com/content/ICCV2025/html/Lv_SUV_Suppressing_Undesired_Video_Content_via_Semantic_Modulation_Based_on_ICCV_2025_paper.html" tabindex="-1"><img src="assets/suv.png" alt="Comparison of edited video frames" width="766" height="398" loading="lazy"></a>
+    <div>
+      <h3><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Lv_SUV_Suppressing_Undesired_Video_Content_via_Semantic_Modulation_Based_on_ICCV_2025_paper.html">SUV: Suppressing Undesired Video Content via Semantic Modulation Based on Text Embeddings</a></h3>
+      <p class="authors"><span>Xiang Lv</span>, <span>Mingwen Shao</span>, <span>Lingzhuang Meng</span>, <span>Chang Liu</span>, <span>Yecong Wan</span>, <strong>Xinyuan Chen</strong></p>
+      <div class="meta"><em>ICCV 2025</em> <a href="https://openaccess.thecvf.com/content/ICCV2025/html/Lv_SUV_Suppressing_Undesired_Video_Content_via_Semantic_Modulation_Based_on_ICCV_2025_paper.html">[Paper]</a> <a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Lv_SUV_Suppressing_Undesired_Video_Content_via_Semantic_Modulation_Based_on_ICCV_2025_paper.pdf">[PDF]</a>
+        <details><summary>[BibTeX]</summary><pre>@inproceedings{lv2025suv,
+  title = {{SUV: Suppressing Undesired Video Content via Semantic Modulation Based on Text Embeddings}},
+  author = {Xiang Lv and Mingwen Shao and Lingzhuang Meng and Chang Liu and Yecong Wan and Xinyuan Chen},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision},
+  year = {2025},
+  pages = {18357--18366},
+  doi = {10.1109/iccv51701.2025.01706},
+  url = {https://openaccess.thecvf.com/content/ICCV2025/html/Lv_SUV_Suppressing_Undesired_Video_Content_via_Semantic_Modulation_Based_on_ICCV_2025_paper.html}
+}</pre></details>
+      </div>
+    </div>
+  </article>
+  <article id="wave">
+    <a class="teaser" href="https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Wave-MambaAD_Wavelet-driven_State_Space_Model_for_Multi-class_Unsupervised_Anomaly_Detection_ICCV_2025_paper.html" tabindex="-1"><img src="assets/wave.png" alt="Spatial and wavelet-domain scans for anomaly detection" width="636" height="454" loading="lazy"></a>
+    <div>
+      <h3><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Wave-MambaAD_Wavelet-driven_State_Space_Model_for_Multi-class_Unsupervised_Anomaly_Detection_ICCV_2025_paper.html">Wave-MambaAD: Wavelet-driven State Space Model for Multi-class Unsupervised Anomaly Detection</a></h3>
+      <p class="authors"><span>Qiao Zhang</span>, <span>Mingwen Shao</span>, <strong>Xinyuan Chen</strong>, <span>Xiang Lv</span>, <span>Kai Xu</span></p>
+      <div class="meta"><em>ICCV 2025</em> <a href="https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Wave-MambaAD_Wavelet-driven_State_Space_Model_for_Multi-class_Unsupervised_Anomaly_Detection_ICCV_2025_paper.html">[Paper]</a> <a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Wave-MambaAD_Wavelet-driven_State_Space_Model_for_Multi-class_Unsupervised_Anomaly_Detection_ICCV_2025_paper.pdf">[PDF]</a>
+        <details><summary>[BibTeX]</summary><pre>@inproceedings{zhang2025wave,
+  title = {{Wave-MambaAD: Wavelet-driven State Space Model for Multi-class Unsupervised Anomaly Detection}},
+  author = {Qiao Zhang and Mingwen Shao and Xinyuan Chen and Xiang Lv and Kai Xu},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision},
+  year = {2025},
+  pages = {20868--20877},
+  doi = {10.1109/iccv51701.2025.01940},
+  url = {https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Wave-MambaAD_Wavelet-driven_State_Space_Model_for_Multi-class_Unsupervised_Anomaly_Detection_ICCV_2025_paper.html}
+}</pre></details>
+      </div>
+    </div>
+  </article>
+</section>
+</main>
+<footer><span>© Xinyuan Chen</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
